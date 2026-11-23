@@ -1,0 +1,360 @@
+/* ==========================================================
+   Plant Shop theme
+   We change Bootstrap's own CSS variables (--bs-...) so every
+   Bootstrap class (buttons, text-success, cards, forms...) uses
+   our premium colours and fonts automatically.
+   ========================================================== */
+
+:root {
+  /* Our colour palette */
+  --ps-forest: #1e3a2f; /* main deep green */
+  --ps-forest-dark: #142a21; /* darker green for hover / footer */
+  --ps-moss: #5b7a66; /* soft green */
+  --ps-cream: #f7f3ec; /* page background */
+  --ps-sand: #ece4d6; /* image placeholders, borders */
+  --ps-gold: #a8844f; /* accent colour */
+  --ps-ink: #1d1f1c; /* main text */
+  --ps-muted: #6f7069; /* secondary text */
+
+  /* Fonts (the --font-... variables are created in app/layout.js) */
+  --bs-body-font-family: var(--font-body), system-ui, sans-serif;
+  --ps-heading-font: var(--font-heading), Georgia, serif;
+
+  /* Point Bootstrap's colours at our palette */
+  --bs-body-bg: var(--ps-cream);
+  --bs-body-color: var(--ps-ink);
+  --bs-secondary-color: var(--ps-muted); /* used by .text-muted */
+  --bs-success: var(--ps-forest);
+  --bs-success-rgb: 30, 58, 47; /* used by .text-success, .bg-success, spinners */
+  --bs-success-bg-subtle: #e3ece5;
+  --bs-success-border-subtle: #c3d5c8;
+  --bs-success-text-emphasis: var(--ps-forest-dark);
+  --bs-link-color-rgb: 30, 58, 47;
+  --bs-link-hover-color-rgb: 168, 132, 79;
+  --bs-border-color: #e4dccd;
+  --bs-border-radius: 0.75rem;
+  --bs-border-radius-lg: 1rem;
+}
+
+/* ---------- Typography ---------- */
+
+h1, h2, h3, h4, h5,
+.h1, .h2, .h3, .h4, .h5,
+.navbar-brand, .font-serif {
+  font-family: var(--ps-heading-font);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* Small uppercase label shown above headings, e.g. "INDOOR" */
+.eyebrow {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ps-gold);
+}
+
+/* ---------- Buttons (pill-shaped, deep green) ---------- */
+
+.btn {
+  border-radius: 999px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+.btn-sm {
+  padding: 0.35rem 1rem;
+}
+.btn-success {
+  --bs-btn-bg: var(--ps-forest);
+  --bs-btn-border-color: var(--ps-forest);
+  --bs-btn-hover-bg: var(--ps-forest-dark);
+  --bs-btn-hover-border-color: var(--ps-forest-dark);
+  --bs-btn-active-bg: var(--ps-forest-dark);
+  --bs-btn-active-border-color: var(--ps-forest-dark);
+  --bs-btn-disabled-bg: var(--ps-moss);
+  --bs-btn-disabled-border-color: var(--ps-moss);
+}
+.btn-outline-success {
+  --bs-btn-color: var(--ps-forest);
+  --bs-btn-border-color: var(--ps-forest);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--ps-forest);
+  --bs-btn-hover-border-color: var(--ps-forest);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--ps-forest);
+  --bs-btn-active-border-color: var(--ps-forest);
+}
+
+/* ---------- Cards, lists and forms ---------- */
+
+.card {
+  --bs-card-border-color: transparent;
+  --bs-card-border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(20, 42, 33, 0.06);
+}
+.card-header {
+  background: #fff;
+  border-bottom-color: var(--bs-border-color);
+}
+.list-group {
+  --bs-list-group-border-color: var(--bs-border-color);
+}
+.form-control {
+  padding: 0.65rem 0.9rem;
+}
+.form-control:focus {
+  border-color: var(--ps-moss);
+  box-shadow: 0 0 0 0.25rem rgba(30, 58, 47, 0.12);
+}
+
+/* ---------- Top announcement bar + navbar ---------- */
+
+.announcement {
+  background: #0d1c15; /* near-black green */
+  color: #d4b47c; /* soft gold text */
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding: 0.45rem 1rem;
+}
+.site-nav {
+  /* Deep forest-green gradient, slightly lighter towards the right */
+  background: linear-gradient(90deg, #13281f 0%, #1e3a2f 55%, #26493c 100%);
+  border-bottom: 1px solid rgba(212, 180, 124, 0.3); /* thin gold line */
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.45);
+}
+/* ---------- Logo (components/Logo.js) ---------- */
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.logo-mark {
+  color: #d4b47c; /* gold icon */
+  flex-shrink: 0;
+  transition: transform 0.4s ease;
+}
+.navbar-brand:hover .logo-mark {
+  transform: rotate(-12deg); /* small playful tilt on hover */
+}
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.logo-name {
+  font-family: var(--ps-heading-font);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #f3ead8; /* cream */
+}
+.logo-tagline {
+  margin-top: 0.3rem;
+  font-family: var(--bs-body-font-family);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: #d4b47c; /* gold */
+}
+.site-nav .nav-link {
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  font-weight: 500;
+  color: rgba(243, 234, 216, 0.85);
+}
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus {
+  color: #d4b47c; /* gold on hover */
+}
+/* Cart icon link: the count badge sits on the icon's top-right corner */
+.cart-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.cart-count {
+  position: absolute;
+  top: 0;
+  left: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.3rem;
+  height: 1.3rem;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: #d4b47c; /* gold badge */
+  color: #142a21;
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0;
+}
+
+/* ---------- Home page hero banner ---------- */
+
+/* Stops the full-width hero from causing a sideways scrollbar.
+   "clip" (unlike "hidden") doesn't break the sticky navbar. */
+html,
+body {
+  overflow-x: clip;
+}
+
+.hero {
+  /* Full width: the hero sits inside the page's centred container, so we
+     stretch it out to the edges of the screen with negative side margins */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-top: -3rem; /* cancel the page's top padding so it touches the navbar */
+
+  display: flex;
+  align-items: center;
+  min-height: min(78vh, 680px);
+  color: #fff;
+  /* Dark green gradient on the left so the text is readable, photo on the right */
+  background:
+    linear-gradient(100deg, rgba(20, 42, 33, 0.95) 0%, rgba(20, 42, 33, 0.72) 40%, rgba(20, 42, 33, 0.15) 100%),
+    url("https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Monstera_deliciosa_-_Wilhelma_01.jpg/1920px-Monstera_deliciosa_-_Wilhelma_01.jpg")
+      center / cover;
+}
+.hero-content {
+  padding: 4rem 0;
+  max-width: 620px;
+}
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 3.9rem);
+  line-height: 1.05;
+}
+.hero .eyebrow {
+  color: #d9c29a;
+}
+
+/* Stop the sticky navbar covering the heading when jumping to #collection */
+#collection {
+  scroll-margin-top: 130px;
+}
+
+/* Three "why shop with us" points under the hero */
+.feature {
+  border-top: 1px solid var(--bs-border-color);
+  padding-top: 1rem;
+}
+
+/* ---------- Product cards ---------- */
+
+.product-card {
+  position: relative;
+  height: 100%;
+  background: #fff;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(20, 42, 33, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.product-card:hover {
+  transform: translateY(-4px); /* lift the card slightly */
+  box-shadow: 0 18px 40px -18px rgba(20, 42, 33, 0.35);
+}
+.product-card-img {
+  position: relative;
+  aspect-ratio: 4 / 5; /* same shape for every image */
+  overflow: hidden;
+  background: var(--ps-sand);
+}
+.product-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.product-card:hover .product-card-img img {
+  transform: scale(1.06); /* slow zoom on hover */
+}
+.product-card .card-title {
+  font-size: 1.2rem;
+}
+.stock-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  background: rgba(255, 255, 255, 0.94);
+  color: #8a2c2c;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+}
+.price {
+  font-weight: 600;
+  color: var(--ps-forest);
+}
+
+/* ---------- Product detail page ---------- */
+
+.product-detail-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 1.25rem;
+  background: var(--ps-sand);
+}
+.info-list {
+  list-style: none;
+  padding: 1rem 0 0;
+  margin: 1.5rem 0 0;
+  border-top: 1px solid var(--bs-border-color);
+  color: var(--ps-muted);
+  font-size: 0.9rem;
+}
+.info-list li + li {
+  margin-top: 0.4rem;
+}
+
+/* ---------- Cart page ---------- */
+
+/* Quantity "− 2 +" control: keep it compact */
+.quantity-selector {
+  width: 140px;
+}
+.quantity-selector .form-control {
+  background: #fff;
+}
+/* Small square thumbnails */
+.cart-img {
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+}
+/* Keep line totals lined up */
+.cart-line-total {
+  min-width: 80px;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  background: var(--ps-forest-dark);
+  color: #cfc8b8;
+  font-size: 0.9rem;
+}
+.site-footer h5,
+.site-footer .footer-brand {
+  color: #fff;
+}
+.site-footer a {
+  color: #cfc8b8;
+  text-decoration: none;
+}
+.site-footer a:hover {
+  color: #fff;
+}
+.site-footer hr {
+  border-color: rgba(255, 255, 255, 0.15);
+}

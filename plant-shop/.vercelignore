@@ -1,0 +1,6 @@
+# Files NOT uploaded to Vercel when deploying with the Vercel CLI.
+# The Firebase keys are added in the Vercel dashboard instead (Environment Variables).
+.env*
+node_modules
+.next
+scripts
