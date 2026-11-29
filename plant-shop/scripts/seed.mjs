@@ -19,7 +19,7 @@ const products = [
   {
     id: "monstera",
     name: "Monstera Deliciosa",
-    price: 899,
+    price: 89,
     category: "Indoor",
     stock: 12,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Monstera_deliciosa_-_Wilhelma_01.jpg/960px-Monstera_deliciosa_-_Wilhelma_01.jpg",
@@ -28,7 +28,7 @@ const products = [
   {
     id: "snake-plant",
     name: "Snake Plant",
-    price: 449,
+    price: 49,
     category: "Indoor",
     stock: 20,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Sansevieria_trifasciata_%2836268%29.jpg/960px-Sansevieria_trifasciata_%2836268%29.jpg",
@@ -37,7 +37,7 @@ const products = [
   {
     id: "money-plant",
     name: "Money Plant",
-    price: 249,
+    price: 29,
     category: "Indoor",
     stock: 30,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Money_Plant_%28Epipremnum_aureum%29_4.jpg/960px-Money_Plant_%28Epipremnum_aureum%29_4.jpg",
@@ -46,7 +46,7 @@ const products = [
   {
     id: "zz-plant",
     name: "ZZ Plant",
-    price: 599,
+    price: 69,
     category: "Indoor",
     stock: 15,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Zamioculcas_zamiifolia_1.jpg/960px-Zamioculcas_zamiifolia_1.jpg",
@@ -57,7 +57,7 @@ const products = [
   {
     id: "aloe-vera",
     name: "Aloe Vera",
-    price: 199,
+    price: 25,
     category: "Succulents",
     stock: 25,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aloe_vera_Lanzarote.jpg/960px-Aloe_vera_Lanzarote.jpg",
@@ -66,7 +66,7 @@ const products = [
   {
     id: "jade-plant",
     name: "Jade Plant",
-    price: 299,
+    price: 35,
     category: "Succulents",
     stock: 18,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Crassula_ovata_2012.jpg/960px-Crassula_ovata_2012.jpg",
@@ -75,7 +75,7 @@ const products = [
   {
     id: "echeveria",
     name: "Echeveria",
-    price: 149,
+    price: 15,
     category: "Succulents",
     stock: 40,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Echeveria_laui_01.JPG/960px-Echeveria_laui_01.JPG",
@@ -86,7 +86,7 @@ const products = [
   {
     id: "peace-lily",
     name: "Peace Lily",
-    price: 499,
+    price: 55,
     category: "Flowering",
     stock: 14,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Peace_Lily_%28Spathiphyllum_chopin%29.jpg/960px-Peace_Lily_%28Spathiphyllum_chopin%29.jpg",
@@ -95,7 +95,7 @@ const products = [
   {
     id: "hibiscus",
     name: "Hibiscus",
-    price: 349,
+    price: 39,
     category: "Flowering",
     stock: 10,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hibiscus_rosa-sinensis_22.jpg/960px-Hibiscus_rosa-sinensis_22.jpg",
@@ -104,7 +104,7 @@ const products = [
   {
     id: "mogra-jasmine",
     name: "Mogra (Jasmine)",
-    price: 299,
+    price: 29,
     category: "Flowering",
     stock: 16,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Jasminum_sambac_kz01.jpg/960px-Jasminum_sambac_kz01.jpg",
@@ -115,7 +115,7 @@ const products = [
   {
     id: "tulsi",
     name: "Tulsi (Holy Basil)",
-    price: 99,
+    price: 12,
     category: "Herbs",
     stock: 50,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Holy_Basil%28Rama%2CKrishna%3BOcimum_tenuiflorum%29.jpg/960px-Holy_Basil%28Rama%2CKrishna%3BOcimum_tenuiflorum%29.jpg",
@@ -124,7 +124,7 @@ const products = [
   {
     id: "mint",
     name: "Mint",
-    price: 79,
+    price: 10,
     category: "Herbs",
     stock: 0, // out of stock, so we can test how the shop handles it
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mint_leaves_%28Mentha_spicata%29.jpg/960px-Mint_leaves_%28Mentha_spicata%29.jpg",
@@ -135,7 +135,7 @@ const products = [
   {
     id: "bougainvillea",
     name: "Bougainvillea",
-    price: 399,
+    price: 45,
     category: "Outdoor",
     stock: 12,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bougainvillea_in_a_pot.JPG/960px-Bougainvillea_in_a_pot.JPG",
@@ -144,7 +144,7 @@ const products = [
   {
     id: "areca-palm",
     name: "Areca Palm",
-    price: 699,
+    price: 79,
     category: "Outdoor",
     stock: 10,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Dypsis_lutescens_02.jpg/960px-Dypsis_lutescens_02.jpg",
@@ -153,7 +153,7 @@ const products = [
   {
     id: "croton",
     name: "Croton",
-    price: 279,
+    price: 29,
     category: "Outdoor",
     stock: 18,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Codiaeum_variegatum%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_01.JPG/960px-Codiaeum_variegatum%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_01.JPG",
@@ -162,7 +162,7 @@ const products = [
   {
     id: "lemon-plant",
     name: "Lemon Plant",
-    price: 549,
+    price: 65,
     category: "Outdoor",
     stock: 8,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brampton_ON_Lemon-Meyer_2021-12-06.jpg/960px-Brampton_ON_Lemon-Meyer_2021-12-06.jpg",
@@ -171,7 +171,7 @@ const products = [
   {
     id: "adenium",
     name: "Adenium (Desert Rose)",
-    price: 449,
+    price: 49,
     category: "Outdoor",
     stock: 9,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Adenium_Plant.jpg/960px-Adenium_Plant.jpg",
@@ -182,7 +182,7 @@ const products = [
   {
     id: "hand-trowel",
     name: "Hand Trowel",
-    price: 199,
+    price: 19,
     category: "Garden Tools",
     stock: 25,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Trowel.JPG/960px-Trowel.JPG",
@@ -191,7 +191,7 @@ const products = [
   {
     id: "pruning-shears",
     name: "Pruning Shears",
-    price: 449,
+    price: 39,
     category: "Garden Tools",
     stock: 15,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Secateur_ouvert.jpg/960px-Secateur_ouvert.jpg",
@@ -200,7 +200,7 @@ const products = [
   {
     id: "watering-can",
     name: "Watering Can (5 L)",
-    price: 549,
+    price: 35,
     category: "Garden Tools",
     stock: 10,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Regadera%2C_jard%C3%ADn_del_molino%2C_Sierra_de_San_Felipe%2C_Set%C3%BAbal%2C_Portugal%2C_2012-05-11%2C_DD_01.JPG/960px-Regadera%2C_jard%C3%ADn_del_molino%2C_Sierra_de_San_Felipe%2C_Set%C3%BAbal%2C_Portugal%2C_2012-05-11%2C_DD_01.JPG",
@@ -209,7 +209,7 @@ const products = [
   {
     id: "gardening-gloves",
     name: "Gardening Gloves",
-    price: 149,
+    price: 15,
     category: "Garden Tools",
     stock: 30,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/A_hand_wearing_bright_floral_gardening_gloves.jpg/960px-A_hand_wearing_bright_floral_gardening_gloves.jpg",
@@ -220,7 +220,7 @@ const products = [
   {
     id: "terracotta-planter",
     name: "Terracotta Planter",
-    price: 349,
+    price: 29,
     category: "Pots & Soil",
     stock: 20,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Terracotta_Pot.jpg/960px-Terracotta_Pot.jpg",
@@ -229,7 +229,7 @@ const products = [
   {
     id: "potting-mix",
     name: "Potting Mix (5 kg)",
-    price: 249,
+    price: 25,
     category: "Pots & Soil",
     stock: 35,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Potting_soil.jpg/960px-Potting_soil.jpg",
@@ -238,7 +238,7 @@ const products = [
   {
     id: "vermicompost",
     name: "Organic Vermicompost (2 kg)",
-    price: 179,
+    price: 19,
     category: "Pots & Soil",
     stock: 40,
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sifted_vermicompost_vermicast.png/960px-Sifted_vermicompost_vermicast.png",
