@@ -60,7 +60,7 @@ export default function OrdersPage() {
           <div className="card-header d-flex flex-wrap justify-content-between gap-2">
             <span>
               {/* createdAt is a Firestore Timestamp; toDate() turns it into a JavaScript Date */}
-              <strong>{order.createdAt?.toDate().toLocaleDateString("en-IN", { dateStyle: "medium" })}</strong>
+              <strong>{order.createdAt?.toDate().toLocaleDateString("en-AE", { dateStyle: "medium" })}</strong>
               <span className="text-muted small ms-2">Order #{order.id}</span>
             </span>
             <span className="badge text-bg-warning align-self-center">{order.status}</span>

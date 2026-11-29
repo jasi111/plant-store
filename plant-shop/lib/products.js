@@ -18,11 +18,11 @@ export async function getProduct(id) {
   return snapshot.exists() ? { id: snapshot.id, ...snapshot.data() } : null;
 }
 
-// Format a number as Indian Rupees, e.g. 899 -> "₹899"
+// Format a number as UAE Dirhams, e.g. 89 -> "AED 89"
 export function formatPrice(amount) {
-  return new Intl.NumberFormat("en-IN", {
+  return new Intl.NumberFormat("en-AE", {
     style: "currency",
-    currency: "INR",
+    currency: "AED",
     maximumFractionDigits: 0,
   }).format(amount);
 }

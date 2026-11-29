@@ -6,7 +6,7 @@
 // can add products from code, so this script will be blocked. After that,
 // products are added or edited by hand in the Firebase console.
 //
-// Each product has: name, price (in INR), image (URL), category, stock, description.
+// Each product has: name, price (in AED), image (URL), category, stock, description.
 // Images are from Wikimedia Commons (free-licensed photos).
 
 import { doc, setDoc, collection, getDocs } from "firebase/firestore";
